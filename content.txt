@@ -1,0 +1,16 @@
+# Content for rooms, items, NPCs and machines. Fields are separated by semicolons.
+ROOM;R0;resting area(R0);The room where you start.
+ROOM;R1;weapon room(R1);A room containing equipment and weapons.
+ROOM;R2;dining room(R2);The station's dining area.
+ROOM;R3;control room(R3);The station's control room.
+ROOM;R4;bedroom(R4);A bedroom inside the station.
+ROOM;R5;spaceship launcher room(R5);The room containing the spaceship launcher.
+ITEM;ITEM_SLOT_0;keycard;A keycard used to access the spaceship launcher.;The launcher room door unlocks.
+ITEM;R1;lasergun;This might come in handy when you meet an enemy;You used your laser gun to attack the alien.
+NPC;R3;controlroomai;Control room AI: The aliens have invaded our space station! Grab our last spaceship in the launcher room and RUN!!!
+NPC;R5;enemyalien;Alien: You shall not pass!!!
+MACHINE;R0;PRODUCER;generator;A generator that produces power.;OFF;power;2
+MACHINE;R2;CONSUMER;lifesupport;Life support consumes oxygen.;ON;oxygen;1
+MACHINE;R4;CONVERTER;oxygenrecycler;Converts power into oxygen.;OFF;power;1;oxygen;1
+RESOURCE;oxygen;20
+RESOURCE;power;0
